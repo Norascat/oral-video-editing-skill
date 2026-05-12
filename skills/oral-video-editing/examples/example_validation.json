@@ -1,0 +1,11 @@
+{
+  "output_video": "03_video_module/02_outputs/sofa_table_auto_broll_v9_final.mp4",
+  "contact_sheet": "03_video_module/02_outputs/sofa_table_auto_broll_v9_contact_sheet.jpg",
+  "resolution": "720x960",
+  "duration_sec": 35.6,
+  "mean_volume_db": -19.3,
+  "max_volume_db": -1.3,
+  "asr": "whisper.cpp local tiny model on v7_pre_audio_for_asr.wav",
+  "subtitle_sync_source": "v9_whisper_cpp_tiny.srt",
+  "notes": ["B-roll has push-in motion", "no ending repeat image", "subtitle and title timing aligned to ASR segments"]
+}
